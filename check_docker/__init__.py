@@ -218,7 +218,7 @@ class App(object):
             blacklisted_containers = list()
             sleep_after_discovery_seconds = 15  # zabbix cannot process discovered items immediately
             is_not_running_thresholds = {'default': '1w'}
-            logging = yaml.load('''
+            logging = yaml.safe_load('''
                 version: 1
                 disable_existing_loggers: False
                 formatters:
